@@ -1,0 +1,7 @@
+.pio
+.venv
+.vscode
+.env
+.claude
+__pycache__
+*.pyc
